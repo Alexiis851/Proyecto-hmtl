@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuestionario mínimo para ver DEMON SLAYER</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("https://cdna.artstation.com/p/assets/images/images/075/292/230/large/vishal-arval-the-houses0001.jpg?1714185976");
+      background-size: cover;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 30px;
+      text-align: center;
+      color: white;
+    }
+
+    h1 {
+      color: #ececec;
+    }
+
+    .pregunta {
+      background: rgb(130, 250, 204); /* semitransparente */
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      display: inline-block;
+      max-width: 400px;
+      color: #000;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      width: 80%;
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cuestionario mínimo para ver DEMON SLAYER</h1>
+
+  <div class="pregunta">
+    <h2>¿De que color es la katana de tanjiro?</h2>
+    <input type="text" placeholder="Escribe tu respuesta aquí" id="respuesta1">
+    <button onclick="verificarRespuesta()">Enviar</button>
+  </div>
+
+  <script>
+    function verificarRespuesta() {
+      const respuesta = document.getElementById("respuesta1").value.toLowerCase();
+      if (respuesta === "negra" || respuesta === "Negra") {
+        alert("¡Correcto!");
+        // Puedes redirigir a la siguiente pregunta
+        // window.location.href = "pregunta2.html";
+      } else {
+        alert("Incorrecto. Es negra");
+      }
+    }
+  </script>
+</body>
+</html>
